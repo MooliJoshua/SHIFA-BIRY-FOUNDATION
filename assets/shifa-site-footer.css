@@ -1,0 +1,25 @@
+/* Shared foundation footer and accessible action colors. */
+html body #sf-site-footer{display:block!important;width:100%;max-width:none;margin:0!important;padding:0!important;background:var(--sf-bg,#fff)!important;color:var(--sf-fg,#171717)!important;border-top:1px solid var(--sf-line,#ddd)!important;text-align:left!important;font-size:15px;line-height:1.65;box-sizing:border-box}
+html body #sf-site-footer .sf-footer-inner{max-width:1320px;margin:0 auto;padding:52px clamp(18px,4vw,48px) 94px;box-sizing:border-box}
+html body #sf-site-footer .sf-footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr 1.2fr;gap:32px;align-items:start}
+html body #sf-site-footer .sf-footer-grid>*{min-width:0}
+html body #sf-site-footer img{display:block;width:min(100%,220px);height:auto;background:#fff;border-radius:8px;padding:5px;box-sizing:border-box;margin:0 0 16px}
+html body #sf-site-footer h4{font-size:16px!important;font-weight:750!important;color:var(--sf-fg,#171717)!important;margin:0 0 15px!important;letter-spacing:0!important}
+html body #sf-site-footer ul{list-style:none!important;padding:0!important;margin:0!important;display:block!important}
+html body #sf-site-footer li{padding:0!important;margin:0 0 9px!important}
+html body #sf-site-footer p{margin:0 0 10px!important;color:var(--sf-muted,#525252)!important;overflow-wrap:anywhere}
+html body #sf-site-footer a{display:inline-block;color:var(--sf-fg,#171717)!important;text-decoration:none;overflow-wrap:anywhere;font-size:inherit!important}
+html body #sf-site-footer a:hover{text-decoration:underline;text-underline-offset:3px}
+html body #sf-site-footer a.sf-footer-donate{background:#111!important;color:#f5cb65!important;border:1px solid #111!important;border-radius:9px;padding:10px 24px;margin-top:7px;font-weight:750!important}
+html body #sf-site-footer .sf-footer-bottom{border-top:1px solid var(--sf-line,#ddd);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:34px;padding-top:24px;font-size:13px}
+html body #sf-site-footer .sf-footer-bottom p{margin:0!important}
+html body #sf-floating-whatsapp{position:fixed!important;bottom:calc(18px + env(safe-area-inset-bottom,0px));right:18px;z-index:1000;display:inline-flex!important;align-items:center;gap:8px;min-height:48px;padding:10px 17px;box-sizing:border-box;border-radius:999px;background:#08783e!important;border:1px solid #fff;color:#fff!important;font:700 14px/1.3 Inter,Arial,sans-serif!important;text-decoration:none!important;box-shadow:0 5px 18px #0003}
+html body #sf-floating-whatsapp svg{flex:none;color:inherit!important}
+html body #sf-floating-whatsapp:hover{background:#065c30!important}
+html body :is(#sf-floating-whatsapp,#sf-site-footer a):focus-visible{outline:3px solid #d4a62c!important;outline-offset:3px}
+html[data-sf-theme="light"] body :is(a.button,a.btn,a.btn-gold,a.btn-outline,a.premium-button,a.donate-button.primary,button.button,button.btn,button.button-primary,#sf-header .sf-donate){color:#f5cb65!important}
+html[data-sf-theme="light"] body :is(a.button,a.btn,a.btn-gold,a.btn-outline,a.premium-button,a.donate-button.primary,button.button,button.btn,button.button-primary,#sf-header .sf-donate):is(:hover,:focus-visible){color:#ffe39a!important}
+html[data-sf-theme="dark"] body #sf-site-footer{background:#000!important;color:#f5f5f5!important}
+@media(max-width:1050px){html body #sf-site-footer .sf-footer-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}}
+@media(max-width:650px){html body #sf-site-footer .sf-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}html body #sf-site-footer .sf-footer-brand{grid-column:1/-1}html body #sf-site-footer .sf-footer-grid>div:last-child{grid-column:1/-1}html body #sf-site-footer .sf-footer-inner{padding-top:34px}html body #sf-floating-whatsapp{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}}
+@media(max-width:340px){html body #sf-site-footer .sf-footer-grid{grid-template-columns:1fr}}
