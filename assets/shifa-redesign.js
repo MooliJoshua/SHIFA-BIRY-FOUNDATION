@@ -31,7 +31,7 @@
   document.addEventListener("submit", function (e) {
     var form = e.target;
     if (!(form instanceof HTMLFormElement) || !form.checkValidity()) return;
-    if (form.matches("[data-shifa-mailform]")) {
+    if (form.matches("[data-shifa-mailform], [data-shifa-directform]")) {
       emit(page === "volunteer.html" ? "shifa_volunteer_email_intent" : page === "sponsor.html" ? "shifa_sponsor_email_intent" : "shifa_contact_email_intent");
     } else if (form.id === "sponsorForm" && page === "sponsor.html") {
       emit("shifa_sponsor_submit_attempt");
